@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMANCARSEAT - Sporty & Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#DC2626',
+                            dark: '#111827',
+                            card: '#1F2937',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)), url('https://images.unsplash.com/photo-1562920616-0b2d5b833125?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #EF4444, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        select {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+        }
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #1a1a1a; }
+        ::-webkit-scrollbar-thumb { background: #DC2626; border-radius: 5px; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-black/90 backdrop-blur-md border-b border-gray-800 fixed w-full z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white tracking-wider">AMAN<span class="text-red-600">CARSEAT</span></a>
+            <a href="#borang-tempahan" class="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-full font-semibold transition duration-300 text-sm md:text-base shadow-[0_0_15px_rgba(220,38,38,0.5)]">
+                Tempah Sekarang
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center text-center px-4 pt-16">
+        <div class="container mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                Transformasi Kereta Anda <br><span class="gradient-text">Sporty & Mewah</span>
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+                Lindungi kusyen asal dengan gaya agresif. Material tahan lasak, selesa, dan menyerlahkan personaliti pemandu.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#features" class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-black px-8 py-3 rounded-full font-semibold transition duration-300">
+                    Lihat Kelebihan
+                </a>
+                <a href="#pricing" class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-full font-semibold transition duration-300 shadow-lg animate-bounce">
+                    Lihat Promosi
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Kenapa Pilih <span class="text-red-600">AMANCARSEAT?</span></h2>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-gray-900 border border-gray-800 rounded-xl hover:border-red-600 transition duration-300">
+                    <div class="text-red-600 text-4xl mb-4"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Tahan Lasak</h3>
+                    <p class="text-gray-400">Material berkualiti tinggi yang tidak mudah koyak dan tahan lama.</p>
+                </div>
+                <div class="p-6 bg-gray-900 border border-gray-800 rounded-xl hover:border-red-600 transition duration-300">
+                    <div class="text-red-600 text-4xl mb-4"><i class="fas fa-tint-slash"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Kalis Air</h3>
+                    <p class="text-gray-400">Senang dicuci. Hanya perlu lap jika tertumpah air atau makanan.</p>
+                </div>
+                <div class="p-6 bg-gray-900 border border-gray-800 rounded-xl hover:border-red-600 transition duration-300">
+                    <div class="text-red-600 text-4xl mb-4"><i class="fas fa-wind"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Tak Panas</h3>
+                    <p class="text-gray-400">Teknologi 'breathable' memastikan anda tidak berpeluh semasa memandu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Pakej Promosi Terhad</h2>
+                <p class="text-gray-400">Pilih pakej yang sesuai dengan kereta anda</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-16">
+                <!-- Package 1 -->
+                <div class="bg-black border border-gray-800 text-white rounded-2xl overflow-hidden shadow-2xl hover:border-red-600 transition duration-300">
+                    <div class="bg-gray-800 p-4 text-center font-bold text-xl border-b border-gray-700">SET 5 SEATER</div>
+                    <div class="p-8 text-center">
+                        <div class="text-5xl font-bold text-red-600 mb-2">RM 189</div>
+                        <p class="text-sm text-gray-500 mb-6">Harga Asal: <span class="line-through">RM 299</span></p>
+                        <ul class="text-left space-y-3 mb-6 text-gray-300 max-w-xs mx-auto">
+                            <li class="flex items-center"><i class="fas fa-check text-red-500 mr-3"></i> Full Set Depan & Belakang</li>
+                            <li class="flex items-center"><i class="fas fa-check text-red-500 mr-3"></i> 2 Bantal Leher Percuma</li>
+                            <li class="flex items-center"><i class="fas fa-check text-red-500 mr-3"></i> Design Sporty</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="bg-black border-2 border-red-600 text-white rounded-2xl overflow-hidden shadow-[0_0_20px_rgba(220,38,38,0.3)] relative transform md:-translate-y-4">
+                    <div class="absolute top-0 right-0 bg-red-600 text-white text-xs px-3 py-1 font-bold uppercase">Paling Laris</div>
+                    <div class="bg-red-700 text-white p-4 text-center font-bold text-xl">SET 7 SEATER</div>
+                    <div class="p-8 text-center">
+                        <div class="text-5xl font-bold text-red-500 mb-2">RM 249</div>
+                        <p class="text-sm text-gray-400 mb-6">Harga Asal: <span class="line-through">RM 399</span></p>
+                        <ul class="text-left space-y-3 mb-6 text-gray-300 max-w-xs mx-auto">
+                            <li class="flex items-center"><i class="fas fa-check text-white mr-3"></i> Full Set 3 Baris</li>
+                            <li class="flex items-center"><i class="fas fa-check text-white mr-3"></i> 4 Bantal Percuma</li>
+                            <li class="flex items-center"><i class="fas fa-check text-white mr-3"></i> Premium Leather Feel</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDER FORM SECTION -->
+    <section id="borang-tempahan" class="py-16 bg-black border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto bg-gray-900 rounded-2xl shadow-2xl overflow-hidden border border-gray-800">
+                
+                <!-- Form Header -->
+                <div class="bg-gradient-to-r from-red-700 to-red-900 p-6 text-center text-white">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2"><i class="fas fa-shopping-cart mr-2"></i> Borang Tempahan</h2>
+                    <p class="opacity-90">Lengkapkan butiran untuk lock harga promosi.</p>
+                </div>
+
+                <!-- Form Body -->
+                <div class="p-6 md:p-10">
+                    <form id="whatsappForm" onsubmit="sendToWhatsapp(event)">
+                        
+                        <!-- Nama -->
+                        <div class="mb-6">
+                            <label for="nama" class="block text-gray-300 font-bold mb-2">Nama Penuh <span class="text-red-500">*</span></label>
+                            <input type="text" id="nama" name="nama" required placeholder="Contoh: Ahmad Albab" 
+                                class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:border-red-600 focus:ring-1 focus:ring-red-600 focus:outline-none transition duration-200">
+                        </div>
+
+                        <!-- Model Kereta -->
+                        <div class="mb-6">
+                            <label for="modelKereta" class="block text-gray-300 font-bold mb-2">Model Kereta <span class="text-red-500">*</span></label>
+                            <input type="text" id="modelKereta" name="modelKereta" required placeholder="Contoh: Perodua Myvi 2018" 
+                                class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:border-red-600 focus:ring-1 focus:ring-red-600 focus:outline-none transition duration-200">
+                        </div>
+
+                        <!-- Design Dropdown & Image Preview -->
+                        <div class="mb-6">
+                            <label for="designOrder" class="block text-gray-300 font-bold mb-2">Pilihan Design <span class="text-red-500">*</span></label>
+                            
+                            <div class="relative mb-4">
+                                <select id="designOrder" name="designOrder" required onchange="changePreviewImage()"
+                                    class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:border-red-600 focus:ring-1 focus:ring-red-600 focus:outline-none transition duration-200 cursor-pointer">
+                                    <option value="" disabled selected class="bg-gray-900">Sila pilih kod design...</option>
+                                    
+                                    <optgroup label="Material Kain Fabric Mesh" class="bg-gray-800 text-red-400 font-bold">
+                                        <option value="Mesh - A1" class="bg-gray-900 text-white">Mesh - A1</option>
+                                        <option value="Mesh - A2" class="bg-gray-900 text-white">Mesh - A2</option>
+                                        <option value="Mesh - A3" class="bg-gray-900 text-white">Mesh - A3</option>
+                                        <option value="Mesh - A4" class="bg-gray-900 text-white">Mesh - A4</option>
+                                    </optgroup>
+
+                                    <optgroup label="Material Kain Fabric Nylon" class="bg-gray-800 text-red-400 font-bold">
+                                        <option value="Nylon - A6" class="bg-gray-900 text-white">Nylon - A6</option>
+                                        <option value="Nylon - A7" class="bg-gray-900 text-white">Nylon - A7</option>
+                                        <option value="Nylon - A8" class="bg-gray-900 text-white">Nylon - A8</option>
+                                        <option value="Nylon - A10" class="bg-gray-900 text-white">Nylon - A10</option>
+                                    </optgroup>
+
+                                    <optgroup label="Material Kain Fabric Silk" class="bg-gray-800 text-red-400 font-bold">
+                                        <option value="Silk - A11" class="bg-gray-900 text-white">Silk - A11</option>
+                                        <option value="Silk - A13" class="bg-gray-900 text-white">Silk - A13</option>
+                                        <option value="Silk - A15" class="bg-gray-900 text-white">Silk - A15</option>
+                                        <option value="Silk - A16" class="bg-gray-900 text-white">Silk - A16</option>
+                                        <option value="Silk - A17" class="bg-gray-900 text-white">Silk - A17</option>
+                                        <option value="Silk - A18" class="bg-gray-900 text-white">Silk - A18</option>
+                                        <option value="Silk - A19" class="bg-gray-900 text-white">Silk - A19</option>
+                                        <option value="Silk - A20" class="bg-gray-900 text-white">Silk - A20</option>
+                                    </optgroup>
+
+                                    <optgroup label="Material Kulit Kalis Air" class="bg-gray-800 text-red-400 font-bold">
+                                        <option value="Kulit - A35" class="bg-gray-900 text-white">Kulit - A35</option>
+                                        <option value="Kulit - A36" class="bg-gray-900 text-white">Kulit - A36</option>
+                                        <option value="Kulit - A38" class="bg-gray-900 text-white">Kulit - A38</option>
+                                        <option value="Kulit - A39" class="bg-gray-900 text-white">Kulit - A39</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <!-- Preview Image Container -->
+                            <div id="imagePreviewContainer" class="hidden w-full rounded-lg border-2 border-red-600 p-2 bg-gray-800 animate-fade-in">
+                                <p class="text-xs text-gray-400 mb-1 text-center">Preview Design:</p>
+                                <img id="designPreviewImage" src="" alt="Design Preview" class="w-full h-64 object-cover rounded-md">
+                            </div>
+                        </div>
+
+                        <!-- Alamat -->
+                        <div class="mb-8">
+                            <label for="alamat" class="block text-gray-300 font-bold mb-2">Alamat Penghantaran <span class="text-red-500">*</span></label>
+                            <textarea id="alamat" name="alamat" required rows="4" placeholder="No rumah, jalan, poskod, bandar..." 
+                                class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:border-red-600 focus:ring-1 focus:ring-red-600 focus:outline-none transition duration-200"></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" 
+                            class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-lg shadow-lg transform transition hover:-translate-y-1 hover:shadow-xl flex items-center justify-center gap-2 text-lg border border-green-500">
+                            <i class="fab fa-whatsapp text-2xl"></i> Hantar Tempahan
+                        </button>
+                        
+                        <p class="text-center text-sm text-gray-500 mt-4">
+                            <i class="fas fa-lock"></i> Data anda dilindungi.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-gray-400 py-8 border-t border-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold text-white mb-4">AMAN<span class="text-red-600">CARSEAT</span></h2>
+            <p class="mb-4 text-gray-500">Menjadikan setiap perjalanan anda lebih selesa dan bergaya.</p>
+            <p class="text-sm">&copy; 2023 AMANCARSEAT Enterprise.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Whatsapp -->
+    <a href="https://wa.me/60123456789?text=Hai%20AMANCARSEAT,%20saya%20berminat%20nak%20tanya" class="fixed bottom-5 right-5 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg z-50 hover:scale-110 transition duration-300" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // --- CONFIGURASI GAMBAR DESIGN ---
+        // Gantikan URL di dalam tanda " " dengan link gambar sebenar anda.
+        // Anda boleh guna link dari Google Drive (pastikan public), Imgur, atau website hosting.
+        
+        const designImages = {
+            "Mesh - A1": "https://placehold.co/600x400/111/DC2626?text=Design+Mesh+A1",
+            "Mesh - A2": "https://placehold.co/600x400/111/DC2626?text=Design+Mesh+A2",
+            "Mesh - A3": "https://placehold.co/600x400/111/DC2626?text=Design+Mesh+A3",
+            "Mesh - A4": "https://placehold.co/600x400/111/DC2626?text=Design+Mesh+A4",
+
+            "Nylon - A6": "https://placehold.co/600x400/111/2563eb?text=Design+Nylon+A6",
+            "Nylon - A7": "https://placehold.co/600x400/111/2563eb?text=Design+Nylon+A7",
+            "Nylon - A8": "https://placehold.co/600x400/111/2563eb?text=Design+Nylon+A8",
+            "Nylon - A10": "https://placehold.co/600x400/111/2563eb?text=Design+Nylon+A10",
+
+            "Silk - A11": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A11",
+            "Silk - A13": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A13",
+            "Silk - A15": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A15",
+            "Silk - A16": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A16",
+            "Silk - A17": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A17",
+            "Silk - A18": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A18",
+            "Silk - A19": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A19",
+            "Silk - A20": "https://placehold.co/600x400/111/d97706?text=Design+Silk+A20",
+
+            "Kulit - A35": "https://placehold.co/600x400/111/16a34a?text=Design+Kulit+A35",
+            "Kulit - A36": "https://placehold.co/600x400/111/16a34a?text=Design+Kulit+A36",
+            "Kulit - A38": "https://placehold.co/600x400/111/16a34a?text=Design+Kulit+A38",
+            "Kulit - A39": "https://placehold.co/600x400/111/16a34a?text=Design+Kulit+A39"
+        };
+
+        function changePreviewImage() {
+            const selectBox = document.getElementById('designOrder');
+            const selectedValue = selectBox.value;
+            const container = document.getElementById('imagePreviewContainer');
+            const image = document.getElementById('designPreviewImage');
+
+            // Jika ada gambar untuk design yang dipilih
+            if (designImages[selectedValue]) {
+                image.src = designImages[selectedValue];
+                container.classList.remove('hidden'); // Tunjuk container
+                container.classList.add('block');
+            } else {
+                container.classList.add('hidden'); // Sembunyi jika tiada gambar
+            }
+        }
+
+        function sendToWhatsapp(e) {
+            e.preventDefault();
+
+            const nama = document.getElementById('nama').value;
+            const model = document.getElementById('modelKereta').value;
+            const design = document.getElementById('designOrder').value;
+            const alamat = document.getElementById('alamat').value;
+            const phone = "60123456789"; 
+
+            const message = `*TEMPAHAN BARU (Tema Hitam)*%0A%0A` +
+                            `Nama: ${nama}%0A` +
+                            `Model Kereta: ${model}%0A` +
+                            `Design: ${design}%0A` +
+                            `Alamat: ${alamat}%0A%0A` +
+                            `Saya berminat untuk proceed order ini.`;
+
+            const url = `https://wa.me/${phone}?text=${message}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
